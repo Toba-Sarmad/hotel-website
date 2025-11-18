@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+    <meta charset="UTF-8">
+    <title>Hotellet</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+    <h1>Välkommen till vårt hotell</h1>
+</header>
+
+<main>
+    <section id="rooms">
+        <h2>Våra rum</h2>
+        <div id="room-list"></div>
+    </section>
+
+    <section id="booking">
+        <h2>Boka ett rum</h2>
+        <form id="booking-form">
+            <label for="room">Välj rum:</label>
+            <select id="room" required></select>
+            <button type="submit">Boka</button>
+        </form>
+        <p id="booking-message"></p>
+    </section>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,7 @@
+{
+  "rooms": [
+    { "id": 1, "type": "Enkelrum", "price": 500, "available": true },
+    { "id": 2, "type": "Dubbelrum", "price": 800, "available": true },
+    { "id": 3, "type": "Svit", "price": 1500, "available": false }
+  ]
+}
